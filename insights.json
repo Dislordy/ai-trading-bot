@@ -1,0 +1,42 @@
+{
+ "latest": {
+  "date": "2026-12-03 16:49",
+  "decided_by": "fallback",
+  "stance": "base",
+  "shares": 6,
+  "stop_price": null,
+  "reason": "Claude wasn't available, so the bot kept the small base amount.",
+  "regime": null,
+  "odds_up_5d": null,
+  "confidence": null,
+  "key_factors": [],
+  "watch_for": null,
+  "model_prob_up": 0.5244,
+  "votes": {
+   "rf": 0.5452,
+   "gb": 0.5131,
+   "lr": 0.515
+  },
+  "market": {
+   "close": 739.38,
+   "week_change": 0.0316,
+   "month_change": -0.0357,
+   "vs_50d_avg": -0.0203,
+   "vs_200d_avg": 0.0068,
+   "from_1y_high": -0.051,
+   "rsi": 49.7,
+   "annual_volatility": 0.3106,
+   "volatility_percentile": 0.972
+  }
+ },
+ "history": [
+  {
+   "date": "2026-12-03 16:49",
+   "regime": null,
+   "odds_up_5d": null,
+   "confidence": null,
+   "model_prob_up": 0.5244,
+   "stance": "base"
+  }
+ ]
+}
