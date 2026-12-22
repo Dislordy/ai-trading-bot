@@ -1,6 +1,6 @@
 {
  "latest": {
-  "date": "2026-12-18 19:13",
+  "date": "2026-12-22 20:30",
   "decided_by": "fallback",
   "stance": "base",
   "shares": 6,
@@ -11,22 +11,22 @@
   "confidence": null,
   "key_factors": [],
   "watch_for": null,
-  "model_prob_up": 0.491,
+  "model_prob_up": 0.5104,
   "votes": {
-   "rf": 0.5095,
-   "gb": 0.417,
-   "lr": 0.5466
+   "rf": 0.5326,
+   "gb": 0.4973,
+   "lr": 0.5013
   },
   "market": {
-   "close": 726.3,
-   "week_change": 0.0297,
-   "month_change": 0.0146,
-   "vs_50d_avg": -0.0212,
-   "vs_200d_avg": -0.013,
-   "from_1y_high": -0.0678,
-   "rsi": 51.0,
-   "annual_volatility": 0.2953,
-   "volatility_percentile": 0.964
+   "close": 727.61,
+   "week_change": 0.0568,
+   "month_change": 0.007,
+   "vs_50d_avg": -0.0169,
+   "vs_200d_avg": -0.012,
+   "from_1y_high": -0.0661,
+   "rsi": 51.3,
+   "annual_volatility": 0.2097,
+   "volatility_percentile": 0.881
   }
  },
  "history": [
@@ -52,6 +52,14 @@
    "odds_up_5d": null,
    "confidence": null,
    "model_prob_up": 0.491,
+   "stance": "base"
+  },
+  {
+   "date": "2026-12-22 20:30",
+   "regime": null,
+   "odds_up_5d": null,
+   "confidence": null,
+   "model_prob_up": 0.5104,
    "stance": "base"
   }
  ]
